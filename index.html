@@ -3,125 +3,136 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sujon | AI & Full-Stack Engineer</title>
+    <title>Md. Sujon | Engineering Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Inter:wght@300;400;700&display=swap');
-        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-        .code-font { font-family: 'Fira Code', monospace; }
-        .gradient-text { background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500&family=Plus+Jakarta+Sans:wght@300;400;700&display=swap');
+        :root { scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b0f1a; color: #94a3b8; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glass { background: rgba(23, 32, 53, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .gradient-border { border-image: linear-gradient(to right, #3b82f6, #8b5cf6) 1; }
+        .nav-link:hover { color: #3b82f6; text-shadow: 0 0 8px rgba(59, 130, 246, 0.5); }
     </style>
 </head>
-<body class="bg-[#0f172a] text-slate-300">
+<body class="selection:bg-blue-500/30">
 
-    <nav class="fixed w-full z-50 bg-[#0f172a]/80 backdrop-blur-md border-b border-slate-800">
+    <nav class="fixed w-full z-50 glass">
         <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <span class="code-font text-blue-400 font-bold text-xl">&lt;SUJON.AI /&gt;</span>
-            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
-                <a href="#skills" class="hover:text-blue-400 transition">Tech</a>
-                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
-                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            <span class="mono text-blue-400 font-bold text-xl tracking-tighter">SUJON_</span>
+            <div class="hidden md:flex space-x-8 text-xs mono uppercase tracking-widest">
+                <a href="#about" class="nav-link transition">01. About</a>
+                <a href="#projects" class="nav-link transition">02. Projects</a>
+                <a href="#contact" class="nav-link transition">03. Contact</a>
             </div>
         </div>
     </nav>
 
-    <section class="pt-32 pb-20 px-6">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="code-font text-blue-400 mb-4">Hi, my name is</h2>
-            <h1 class="text-5xl md:text-7xl font-bold text-slate-100 mb-6">Sujon.</h1>
-            <h2 class="text-4xl md:text-6xl font-bold text-slate-400 mb-8">I build intelligent systems.</h2>
-            <p class="max-w-xl text-lg leading-relaxed mb-10">
-                I'm a <span class="text-blue-400">Computer Science student</span> specializing in bridging the gap between 
-                <span class="text-purple-400 font-semibold">Laravel Backends</span> and <span class="text-purple-400 font-semibold">AI Models</span>. 
-                From System Analysis to Deep Learning deployment, I turn blueprints into functional code.
-            </p>
-            <a href="#projects" class="inline-block border-2 border-blue-400 text-blue-400 px-8 py-3 rounded-md font-bold hover:bg-blue-400/10 transition">View My Work</a>
+    <section class="min-h-screen flex flex-col justify-center px-6 max-w-6xl mx-auto">
+        <p class="mono text-blue-400 mb-4 animate-pulse"># ULAB CSE Student</p>
+        <h1 class="text-6xl md:text-8xl font-bold text-white mb-4">Md. Sujon<span class="text-blue-500">.</span></h1>
+        <h2 class="text-3xl md:text-5xl font-bold text-slate-500 mb-8">I solve problems with Machine Learning.</h2>
+        <p class="max-w-xl text-lg leading-relaxed mb-10">
+            Based in <span class="text-white">Dhaka, Bangladesh</span>, I specialize in building predictive models 
+            and engineering robust software solutions. Currently exploring the intersection of 
+            <span class="text-blue-400">System Analysis</span> and <span class="text-blue-400">Deep Learning</span>.
+        </p>
+        <div class="flex space-x-6">
+            <a href="https://github.com/sujon-hossain" target="_blank" class="text-2xl hover:text-white transition"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/sujon12" target="_blank" class="text-2xl hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+            <a href="https://leetcode.com/u/sujoncoder/" target="_blank" class="text-2xl hover:text-white transition"><i class="fas fa-code"></i></a>
         </div>
     </section>
 
-    <section id="skills" class="py-20 bg-[#1e293b]/50">
-        <div class="max-w-6xl mx-auto px-6">
-            <h3 class="text-2xl font-bold text-slate-100 mb-12 flex items-center">
-                <span class="text-blue-400 code-font mr-4">01.</span> Technical Toolkit
-            </h3>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                <div class="p-6 bg-[#0f172a] rounded-lg border border-slate-800 shadow-xl">
-                    <i class="fab fa-laravel text-red-500 text-3xl mb-4"></i>
-                    <p class="font-bold">Laravel</p>
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+        <h3 class="text-3xl font-bold text-white mb-12 flex items-center">
+            <span class="mono text-blue-400 mr-4 text-xl">02.</span> Selected Projects
+        </h3>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="glass p-8 rounded-2xl group hover:border-blue-500/50 transition duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="text-blue-400 text-4xl"><i class="fas fa-graduation-cap"></i></div>
+                    <span class="mono text-xs text-slate-500">JAN 2026</span>
                 </div>
-                <div class="p-6 bg-[#0f172a] rounded-lg border border-slate-800 shadow-xl">
-                    <i class="fab fa-python text-yellow-500 text-3xl mb-4"></i>
-                    <p class="font-bold">Flask & AI</p>
+                <h4 class="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition">CGPA Prediction Analysis</h4>
+                <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                    Built a Regression-based ML model achieving high accuracy in forecasting academic outcomes based on student study habits and behavioral patterns.
+                </p>
+                <div class="flex gap-3 mono text-[10px] uppercase">
+                    <span class="bg-blue-500/10 text-blue-400 px-3 py-1 rounded">Python</span>
+                    <span class="bg-blue-500/10 text-blue-400 px-3 py-1 rounded">Scikit-Learn</span>
+                    <span class="bg-blue-500/10 text-blue-400 px-3 py-1 rounded">Regression</span>
                 </div>
-                <div class="p-6 bg-[#0f172a] rounded-lg border border-slate-800 shadow-xl">
-                    <i class="fas fa-brain text-purple-500 text-3xl mb-4"></i>
-                    <p class="font-bold">Deep Learning</p>
+            </div>
+
+            <div class="glass p-8 rounded-2xl group hover:border-blue-500/50 transition duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="text-blue-400 text-4xl"><i class="fas fa-heartbeat"></i></div>
+                    <span class="mono text-xs text-slate-500">MAR 2026</span>
                 </div>
-                <div class="p-6 bg-[#0f172a] rounded-lg border border-slate-800 shadow-xl">
-                    <i class="fas fa-camera text-green-500 text-3xl mb-4"></i>
-                    <p class="font-bold">OpenCV</p>
+                <h4 class="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition">Symptom-Based Diagnosis</h4>
+                <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                    Uses Decision Trees and Random Forests to predict health outcomes by learning patterns from historical patient profile data and reported symptoms.
+                </p>
+                <div class="flex gap-3 mono text-[10px] uppercase">
+                    <span class="bg-purple-500/10 text-purple-400 px-3 py-1 rounded">Decision Tree</span>
+                    <span class="bg-purple-500/10 text-purple-400 px-3 py-1 rounded">Random Forest</span>
+                    <span class="bg-purple-500/10 text-purple-400 px-3 py-1 rounded">HealthTech</span>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-2xl group hover:border-blue-500/50 transition duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="text-blue-400 text-4xl"><i class="fas fa-gamepad"></i></div>
+                    <span class="mono text-xs text-slate-500">MAY 2025</span>
+                </div>
+                <h4 class="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition">Blackjack 21 Game</h4>
+                <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                    A fully functional terminal-based game logic implementation focusing on object-oriented principles, player state management, and rule validation.
+                </p>
+                <div class="flex gap-3 mono text-[10px] uppercase">
+                    <span class="bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded">Python OOP</span>
+                    <span class="bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded">Game Logic</span>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-2xl group hover:border-blue-500/50 transition duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="text-blue-400 text-4xl"><i class="fas fa-mug-hot"></i></div>
+                    <span class="mono text-xs text-slate-500">JUN 2025</span>
+                </div>
+                <h4 class="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition">Coffee/Tea Prototype</h4>
+                <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                    Designed and programmed a hardware-simulated vending machine prototype focusing on state-machine logic and resource management.
+                </p>
+                <div class="flex gap-3 mono text-[10px] uppercase">
+                    <span class="bg-orange-500/10 text-orange-400 px-3 py-1 rounded">Prototyping</span>
+                    <span class="bg-orange-500/10 text-orange-400 px-3 py-1 rounded">Logic Flow</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="projects" class="py-20">
-        <div class="max-w-6xl mx-auto px-6">
-            <h3 class="text-2xl font-bold text-slate-100 mb-12 flex items-center">
-                <span class="text-blue-400 code-font mr-4">02.</span> Featured Projects
-            </h3>
-            
-            <div class="grid md:grid-cols-2 gap-8">
-                <div class="group bg-[#1e293b] p-8 rounded-xl border border-slate-800 hover:-translate-y-2 transition duration-300">
-                    <div class="flex justify-between mb-6">
-                        <i class="far fa-folder text-blue-400 text-4xl"></i>
-                        <div class="space-x-4">
-                            <i class="fab fa-github hover:text-white cursor-pointer"></i>
-                            <i class="fas fa-external-link-alt hover:text-white cursor-pointer"></i>
-                        </div>
-                    </div>
-                    <h4 class="text-2xl font-bold text-slate-100 mb-4 group-hover:text-blue-400">AI Exam Proctoring</h4>
-                    <p class="text-slate-400 mb-6">A real-time monitoring system using **OpenCV** to detect cheating behaviors via gaze tracking and object detection.</p>
-                    <div class="flex flex-wrap gap-3 text-xs code-font">
-                        <span class="bg-[#0f172a] px-3 py-1 rounded-full">Python</span>
-                        <span class="bg-[#0f172a] px-3 py-1 rounded-full">Flask</span>
-                        <span class="bg-[#0f172a] px-3 py-1 rounded-full">OpenCV</span>
-                    </div>
-                </div>
-
-                <div class="group bg-[#1e293b] p-8 rounded-xl border border-slate-800 hover:-translate-y-2 transition duration-300">
-                    <div class="flex justify-between mb-6">
-                        <i class="far fa-folder text-blue-400 text-4xl"></i>
-                        <div class="space-x-4">
-                            <i class="fab fa-github hover:text-white cursor-pointer"></i>
-                            <i class="fas fa-external-link-alt hover:text-white cursor-pointer"></i>
-                        </div>
-                    </div>
-                    <h4 class="text-2xl font-bold text-slate-100 mb-4 group-hover:text-blue-400">Dengue Risk Forecaster</h4>
-                    <p class="text-slate-400 mb-6">An ML application built with **Laravel** and **Scikit-learn** to predict regional risk levels based on climate data.</p>
-                    <div class="flex flex-wrap gap-3 text-xs code-font">
-                        <span class="bg-[#0f172a] px-3 py-1 rounded-full">Laravel</span>
-                        <span class="bg-[#0f172a] px-3 py-1 rounded-full">ML</span>
-                        <span class="bg-[#0f172a] px-3 py-1 rounded-full">MySQL</span>
-                    </div>
-                </div>
-            </div>
+    <section id="contact" class="py-32 px-6 max-w-4xl mx-auto text-center">
+        <h3 class="mono text-blue-400 mb-4 text-sm">03. Connect with me</h3>
+        <h2 class="text-5xl font-bold text-white mb-8">Get In Touch</h2>
+        <p class="text-slate-400 mb-10">
+            I am currently open to internship opportunities and collaboration on AI/ML projects. 
+            Whether you have a question or just want to say hi, my inbox is open!
+        </p>
+        <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+            <a href="mailto:md.sujon.cse@ulab.edu.bd" class="px-8 py-4 border border-blue-400 text-blue-400 font-bold rounded hover:bg-blue-400/10 transition mono">
+                md.sujon.cse@ulab.edu.bd
+            </a>
+            <span class="mono text-slate-600">OR</span>
+            <span class="mono text-white tracking-widest">+8801826421092</span>
         </div>
     </section>
 
-    <section id="contact" class="py-32 text-center">
-        <div class="max-w-2xl mx-auto px-6">
-            <h3 class="text-blue-400 code-font mb-4">03. What's Next?</h3>
-            <h2 class="text-4xl font-bold text-slate-100 mb-6">Get In Touch</h2>
-            <p class="mb-10 text-slate-400">I'm currently looking for opportunities to contribute to AI-driven projects or full-stack Laravel development. My inbox is always open!</p>
-            <a href="mailto:your-email@example.com" class="border-2 border-blue-400 text-blue-400 px-10 py-4 rounded-md font-bold hover:bg-blue-400/10 transition">Say Hello</a>
-        </div>
-    </section>
-
-    <footer class="py-8 text-center border-t border-slate-800 text-sm code-font">
-        Designed & Built by Sujon &copy; 2026
+    <footer class="py-10 text-center mono text-xs text-slate-600 border-t border-white/5">
+        &copy; 2026 MD. SUJON • BUILT WITH TAILWIND & LOGIC
     </footer>
 
 </body>
